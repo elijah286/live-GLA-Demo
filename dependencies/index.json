@@ -837,8 +837,16 @@
           "version": "26.3.0.49790-0+f638"
         },
         {
+          "name": "ni-dotnetcore-interface",
+          "version": "26.3.3.49167-0+f15"
+        },
+        {
           "name": "ni-dotnetcore-interface-x86",
           "version": "26.3.0.49790-0+f638"
+        },
+        {
+          "name": "ni-dotnetcore-interface-x86",
+          "version": "26.3.3.49167-0+f15"
         },
         {
           "name": "ni-error-report-x86",
@@ -913,12 +921,20 @@
           "version": "26.3.2.49153-0+f1"
         },
         {
+          "name": "ni-labview-2026-core-en",
+          "version": "26.3.3.49167-0+f15"
+        },
+        {
           "name": "ni-labview-2026-coreother",
           "version": "26.3.0.49792-0+f640"
         },
         {
           "name": "ni-labview-2026-coreother",
           "version": "26.3.1.49171-0+f19"
+        },
+        {
+          "name": "ni-labview-2026-coreother",
+          "version": "26.3.3.49167-0+f15"
         },
         {
           "name": "ni-labview-2026-deployable-license",
@@ -935,6 +951,10 @@
         {
           "name": "ni-labview-2026-executable",
           "version": "26.3.1.49171-0+f19"
+        },
+        {
+          "name": "ni-labview-2026-executable",
+          "version": "26.3.3.49167-0+f15"
         },
         {
           "name": "ni-labview-2026-ff-runtime-engine",
@@ -973,12 +993,20 @@
           "version": "26.3.2.49153-0+f1"
         },
         {
+          "name": "ni-labview-2026-runtime-engine",
+          "version": "26.3.3.49167-0+f15"
+        },
+        {
           "name": "ni-labview-2026-runtime-engine-resource",
           "version": "26.3.0.49794-0+f642"
         },
         {
           "name": "ni-labview-2026-runtime-engine-resource",
           "version": "26.3.2.49153-0+f1"
+        },
+        {
+          "name": "ni-labview-2026-runtime-engine-resource",
+          "version": "26.3.3.49167-0+f15"
         },
         {
           "name": "ni-labview-2026-runtime-engine-resource-x64",
@@ -993,6 +1021,10 @@
           "version": "26.3.2.49153-0+f1"
         },
         {
+          "name": "ni-labview-2026-runtime-engine-resource-x64",
+          "version": "26.3.3.49167-0+f15"
+        },
+        {
           "name": "ni-labview-2026-runtime-engine-x86",
           "version": "26.3.0.49794-0+f642"
         },
@@ -1003,6 +1035,10 @@
         {
           "name": "ni-labview-2026-runtime-engine-x86",
           "version": "26.3.2.49153-0+f1"
+        },
+        {
+          "name": "ni-labview-2026-runtime-engine-x86",
+          "version": "26.3.3.49167-0+f15"
         },
         {
           "name": "ni-labview-2026-scripting-codegen",
@@ -1019,6 +1055,10 @@
         {
           "name": "ni-labview-2026-vilib",
           "version": "26.3.1.49171-0+f19"
+        },
+        {
+          "name": "ni-labview-2026-vilib",
+          "version": "26.3.3.49167-0+f15"
         },
         {
           "name": "ni-labview-2026q3-nls-plugin",
@@ -2167,6 +2207,10 @@
         {
           "name": "ni-python-interface",
           "version": "26.3.0.49370-0+f218"
+        },
+        {
+          "name": "ni-python-interface",
+          "version": "26.3.3.49154-0+f2"
         },
         {
           "name": "ni-realtime-error-dialog-x64",
